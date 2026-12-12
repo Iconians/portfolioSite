@@ -44,7 +44,7 @@ export function GalleryThumbnailGrid({
                     src={image.url}
                     alt={image.alt}
                     fill
-                    sizes="(max-width: 768px) 100vw, 50vw"
+                    sizes="(min-width: 1280px) 612px, (min-width: 640px) calc(50vw - 28px), calc(100vw - 34px)"
                     className="object-contain object-center"
                   />
                 </div>

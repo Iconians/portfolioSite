@@ -42,6 +42,7 @@ function ArticleCard({
             src={coverImageUrl}
             alt={coverImageAlt || title}
             fill
+            sizes="(min-width: 1280px) 398px, (min-width: 1024px) calc((100vw - 86px) / 3), (min-width: 768px) calc(50vw - 30px), calc(100vw - 34px)"
             className="object-cover transition-transform motion-reduce:transform-none group-hover:scale-105 group-focus-within:scale-105"
           />
         </div>

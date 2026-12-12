@@ -46,6 +46,8 @@ const nextConfig: NextConfig = {
     return config;
   },
   images: {
+    // 31 days. Upstream max-age still wins when longer (effective TTL = max of the two).
+    minimumCacheTTL: 2678400,
     remotePatterns: [
       {
         protocol: "https",
