@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { resolveEditorMdxForSubmit } from "@/components/Admin/article-editor/resolve-editor-mdx";
 import { serializeToMDX } from "@/components/Admin/mdxSerializer";

@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { rewritePortfolioItemDisplayMedia, isDisplayablePortfolioListImage } from "@/lib/portfolio/display-media-url";
 import { mapPlatformAdminDetailToEditorLoad } from "@/lib/project-write/platform-admin-mapper";

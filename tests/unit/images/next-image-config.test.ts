@@ -1,5 +1,5 @@
-import { describe, expect, test } from "bun:test";
 import { imageConfigDefault } from "next/dist/shared/lib/image-config";
+import { describe, expect, test } from "vitest";
 
 import nextConfig from "../../../next.config";
 

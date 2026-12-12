@@ -4,8 +4,8 @@
  * Performs SELECT-only operations. Does not mutate data.
  *
  * Usage:
- *   bun run scripts/audit-portfolio-media-urls.ts
- *   bun run scripts/audit-portfolio-media-urls.ts --json
+ *   npx tsx scripts/audit-portfolio-media-urls.ts
+ *   npx tsx scripts/audit-portfolio-media-urls.ts --json
  */
 
 import "dotenv/config";

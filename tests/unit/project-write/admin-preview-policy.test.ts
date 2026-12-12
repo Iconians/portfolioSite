@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { getProjectReadSource } from "@/lib/project-read/config";
 import { resetCoherentProjectSourceConfigurationForTests } from "@/lib/project-source/coherence";

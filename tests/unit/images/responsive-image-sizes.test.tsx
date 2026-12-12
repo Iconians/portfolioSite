@@ -1,25 +1,20 @@
-import * as bunTest from "bun:test";
-import { describe, expect, test } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
+import { describe, expect, test, vi } from "vitest";
+
+import { PortfolioList } from "@/components/Admin/PortfolioList";
+import { ArticleCard } from "@/components/patterns/ArticleCard";
+import { GalleryThumbnailGrid } from "@/components/patterns/GalleryThumbnailGrid";
+import { ProjectDetailHero } from "@/components/Portfolio/ProjectDetailHero";
 
 import type { ReactElement } from "react";
 
 // PortfolioList imports server actions (server-only); stub them so the list renders in isolation.
-// The repo's bun:test type shim omits `mock`, so read it from the runtime module namespace.
-const { mock } = bunTest as unknown as {
-  mock: { module: (specifier: string, factory: () => Record<string, unknown>) => void };
-};
-mock.module("@/lib/actions/portfolio", () => ({
+vi.mock("@/lib/actions/portfolio", () => ({
   deletePortfolioAction: async () => ({ success: true }),
 }));
-mock.module("@/lib/actions/portfolio-lifecycle", () => ({
+vi.mock("@/lib/actions/portfolio-lifecycle", () => ({
   archivePortfolioProjectAction: async () => ({ success: true }),
 }));
-
-const { PortfolioList } = await import("@/components/Admin/PortfolioList");
-const { ArticleCard } = await import("@/components/patterns/ArticleCard");
-const { GalleryThumbnailGrid } = await import("@/components/patterns/GalleryThumbnailGrid");
-const { ProjectDetailHero } = await import("@/components/Portfolio/ProjectDetailHero");
 
 type Img = { sizes: string; widths: number[]; alt: string };
 

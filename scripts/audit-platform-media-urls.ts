@@ -5,8 +5,8 @@
  * Authoritative Platform normalization must occur in the Platform API repo.
  *
  * Usage:
- *   bun run scripts/audit-platform-media-urls.ts
- *   bun run scripts/audit-platform-media-urls.ts --json
+ *   npx tsx scripts/audit-platform-media-urls.ts
+ *   npx tsx scripts/audit-platform-media-urls.ts --json
  */
 
 import "dotenv/config";

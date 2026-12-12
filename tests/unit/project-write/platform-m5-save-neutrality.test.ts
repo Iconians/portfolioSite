@@ -1,6 +1,6 @@
-import { describe, expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { describe, expect, test } from "vitest";
 
 import { buildPlatformCaseStudyPatchRequest } from "@/lib/project-write/platform-update-mapper";
 

@@ -1,5 +1,5 @@
-import { describe, expect, test } from "bun:test";
 import { serialize } from "next-mdx-remote/serialize";
+import { describe, expect, test } from "vitest";
 
 import {
   isMdxBlockCode,

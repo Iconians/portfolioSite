@@ -10,6 +10,7 @@ import { SiteFooter } from "@/components/SiteFooter/SiteFooter";
 import { Heading } from "@/components/typography/Heading";
 import { Text } from "@/components/typography/Text";
 import { Badge } from "@/components/ui/badge";
+import { decodeArticleSlugParam } from "@/lib/articles/article-slug";
 import { formatReadTime } from "@/lib/articles/read-time";
 import { getPostBySlug } from "@/lib/mdx";
 
@@ -18,7 +19,13 @@ interface BlogPostProps {
 }
 
 export default async function BlogPost({ params }: BlogPostProps) {
-  const { slug } = await params;
+  const { slug: slugParam } = await params;
+  const slug = decodeArticleSlugParam(slugParam);
+
+  if (!slug) {
+    notFound();
+  }
+
   const post = await getPostBySlug(slug);
 
   if (!post) {

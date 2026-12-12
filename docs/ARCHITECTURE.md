@@ -113,7 +113,7 @@ getStorageProvider() → LocalStorageProvider | S3StorageProvider
 | Object storage | Cloudflare R2 (S3-compatible) |
 | Auth | Auth.js / NextAuth v5 |
 | Deploy | Vercel |
-| Tests | Bun test runner (`tests/unit/`) |
+| Tests | Vitest via `npm test` (`tests/unit/`, `src/__tests__/`) |
 
 ---
 

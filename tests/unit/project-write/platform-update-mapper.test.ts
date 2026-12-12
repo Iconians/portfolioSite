@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { PlatformSlugImmutableError } from "@/lib/project-write/platform-update-errors";
 import { buildPlatformCaseStudyPatchRequest } from "@/lib/project-write/platform-update-mapper";

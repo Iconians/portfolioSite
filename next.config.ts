@@ -58,6 +58,9 @@ const nextConfig: NextConfig = {
   },
   // Ensure Prisma client is not bundled (server-side only)
   serverExternalPackages: ["@prisma/client", "@prisma/adapter-pg"],
+  // next-mdx-remote is on Next's default server-external list; bundling it makes MDXRemote use the
+  // same React instance as the app during SSR (avoids the null-dispatcher useState crash).
+  transpilePackages: ["next-mdx-remote"],
   // Pin Turbopack root to this project (avoids wrong root when parent/home has a lockfile)
   turbopack: { root: projectRoot },
   // TS 7 has no JS compiler API; run project-local tsc during build (see TS 6/7 side-by-side setup)

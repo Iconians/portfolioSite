@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { S3StorageProvider } from "@/lib/storage/s3.provider";
 

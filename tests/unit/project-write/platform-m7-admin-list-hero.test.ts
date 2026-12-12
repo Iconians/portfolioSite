@@ -1,6 +1,6 @@
-import { describe, expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { describe, expect, test } from "vitest";
 
 import { isDisplayablePortfolioListImage } from "@/lib/portfolio/display-media-url";
 import { mapPlatformAdminListItemToPortfolioListRow } from "@/lib/project-write/admin-portfolio-list-mapper";

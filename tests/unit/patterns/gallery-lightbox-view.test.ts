@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import {
   DEFAULT_GALLERY_LIGHTBOX_VIEW_MODE,

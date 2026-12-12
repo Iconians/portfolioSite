@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { CreatePortfolioProjectInputSchema } from "@/lib/project-write/create-portfolio-project-input";
 import {
