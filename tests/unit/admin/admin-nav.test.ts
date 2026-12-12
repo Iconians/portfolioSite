@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { isAdminNavActive } from "@/components/Admin/layout/admin-nav-config";
 

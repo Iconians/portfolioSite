@@ -1,6 +1,6 @@
-import { describe, expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { describe, expect, test } from "vitest";
 
 describe("platform M7 invalidation integration", () => {
   test("presign action does not call public cache invalidation", () => {

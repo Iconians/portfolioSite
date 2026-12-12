@@ -43,7 +43,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: "22"
+          node-version: "24"
           cache: "npm"
 
       - name: Install
@@ -54,6 +54,12 @@ jobs:
 
       - name: ESLint
         run: npm run lint
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
 
       - name: Prisma migrate (CI database)
         run: npx prisma migrate deploy

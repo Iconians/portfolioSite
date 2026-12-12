@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { PlatformApiReadClient } from "@/lib/project-read/platform-api-client";
 import { PlatformApiProjectReadProvider } from "@/lib/project-read/platform-api-project-read-provider";

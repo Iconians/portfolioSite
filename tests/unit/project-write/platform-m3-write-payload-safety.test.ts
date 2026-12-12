@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { splitProjectEditorPayload } from "@/lib/portfolio/project-editor";
 import { mapPlatformAdminDetailToEditorLoad } from "@/lib/project-write/platform-admin-mapper";

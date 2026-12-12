@@ -75,6 +75,7 @@ export function PortfolioList({
                 src={item.img}
                 alt={item.caption}
                 fill
+                sizes="(min-width: 1408px) 486px, (min-width: 1024px) calc(50vw - 218px), (min-width: 768px) calc(50vw - 74px), (min-width: 640px) calc(100vw - 82px), calc(100vw - 74px)"
                 className="object-cover"
               />
             ) : (

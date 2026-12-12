@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import {
   PLATFORM_MEDIA_BROWSER_UPLOAD_FAILURE_MESSAGE,

@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { AdminProjectLoadError } from "@/lib/project-write/admin-project-load-error";
 import { resolvePlatformCaseStudyIdBySlug } from "@/lib/project-write/identity-bridge";

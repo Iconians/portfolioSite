@@ -28,6 +28,7 @@ export function ProjectDetailHero({ project }: ProjectDetailHeroProps) {
             alt={project.caption}
             width={1400}
             height={600}
+            sizes="(min-width: 1280px) 1246px, calc(100vw - 34px)"
             priority
             className="h-full w-full object-cover"
           />

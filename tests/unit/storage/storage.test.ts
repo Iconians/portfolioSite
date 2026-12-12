@@ -1,7 +1,7 @@
-import { afterEach, describe, expect, test } from "bun:test";
 import { mkdtemp, rm } from "fs/promises";
 import os from "os";
 import path from "path";
+import { afterEach, describe, expect, test } from "vitest";
 
 import { getStorageProviderKind } from "@/lib/storage/config";
 import { getStorageProvider } from "@/lib/storage/factory";

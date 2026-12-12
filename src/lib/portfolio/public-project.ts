@@ -52,7 +52,7 @@ export function uniqueCategories(categories: string[]): string[] {
 
 export function getSiteUrl(): string {
   const configured = process.env.NEXTAUTH_URL?.trim().replace(/\/$/, "");
-  return configured || "https://www.clytoncripe.com";
+  return configured || "https://www.claytoncripe.com";
 }
 
 export function toAbsoluteAssetUrl(url: string, siteUrl = getSiteUrl()): string {

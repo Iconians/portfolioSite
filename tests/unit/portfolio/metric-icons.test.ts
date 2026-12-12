@@ -1,4 +1,3 @@
-import { describe, expect, test } from "bun:test";
 import {
   Accessibility,
   BarChart3,
@@ -8,6 +7,7 @@ import {
   ListChecks,
   TestTube2,
 } from "lucide-react";
+import { describe, expect, test } from "vitest";
 
 import { getMetricIcon } from "@/lib/portfolio/metric-icons";
 

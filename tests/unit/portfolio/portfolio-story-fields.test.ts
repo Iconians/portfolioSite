@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { splitProjectEditorPayload } from "@/lib/portfolio/project-editor";
 import { PortfolioStoryFieldsSchema } from "@/lib/types/portfolio";

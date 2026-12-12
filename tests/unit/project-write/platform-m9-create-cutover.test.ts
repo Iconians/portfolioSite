@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 describe("P11-M9 create cutover gate", () => {
   test("createPortfolioProjectAction is the platform-api create path", async () => {

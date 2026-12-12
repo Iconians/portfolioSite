@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { parseArchitectureLayers } from "@/lib/portfolio/architecture-layers";
 

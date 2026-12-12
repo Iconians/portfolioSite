@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { getVersionReorderPair } from "@/lib/portfolio/version-order";
 import { ProjectVersionInputSchema } from "@/lib/types/portfolio";

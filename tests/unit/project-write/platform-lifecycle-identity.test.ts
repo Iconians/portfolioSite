@@ -1,6 +1,6 @@
-import { describe, expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { describe, expect, test } from "vitest";
 
 const PLATFORM_CASE_STUDY_ID = "00000000-0000-4000-8000-000000000001";
 const PORTFOLIO_LOCAL_ID = "11111111-1111-4111-8111-111111111111";

@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { describe, expect, test } from "vitest";
 
 import { getMetricReorderPair } from "@/lib/portfolio/metric-order";
 import { PortfolioMetricInputSchema } from "@/lib/types/portfolio";

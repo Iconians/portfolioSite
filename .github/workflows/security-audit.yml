@@ -20,8 +20,8 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
-          # LTS for npm ci / audit; actions v5 run on Node 24 (no Node 20 action-runtime deprecation)
-          node-version: "22"
+          # Node 24 (matches engines.node 24.x) for npm ci / audit
+          node-version: "24"
           cache: "npm"
 
       - name: Install deps

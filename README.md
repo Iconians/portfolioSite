@@ -23,39 +23,39 @@ Design system (presentation layer): [`docs/design-system.md`](docs/design-system
 | Database | Neon PostgreSQL + Prisma 7 |
 | Auth | Auth.js (NextAuth v5) |
 | Media storage | Local (dev) / Cloudflare R2 via S3 API (prod) |
-| Package manager | Bun |
+| Runtime / package manager | Node.js 24 (`engines.node: 24.x`) + npm |
 | Deploy | Vercel |
 
 ---
 
 ## Running Locally
 
-**Prerequisites:** Bun, PostgreSQL (Neon recommended), env vars configured.
+**Prerequisites:** Node.js 24 with npm, PostgreSQL (Neon recommended), env vars configured.
 
 ```bash
 git clone https://github.com/Iconians/portfolioSite.git
 cd portfolioSite
-bun install
+npm ci
 
 # Configure environment (DATABASE_URL, AUTH_SECRET, storage vars — see below)
 cp .env.example .env.local   # if present; otherwise copy from team docs
 
-bun run db:migrate:deploy
-bun run dev
+npm run db:migrate:deploy
+npm run dev
 ```
 
 Open http://localhost:3000.
 
-`bun run dev` runs `prisma generate` first so schema changes are picked up automatically.
+`npm run dev` runs `prisma generate` first so schema changes are picked up automatically.
 
 ### First-time content (optional)
 
 For a fresh database only:
 
 ```bash
-bun run seed:admin          # Create admin user
-bun run migrate:content     # Import legacy MDX articles + seed portfolio/reviews
-bun run backfill:portfolio-slugs
+npm run seed:admin          # Create admin user
+npm run migrate:content     # Import legacy MDX articles + seed portfolio/reviews
+npm run backfill:portfolio-slugs
 ```
 
 Production and normal admin workflows do **not** require these scripts.
@@ -90,7 +90,7 @@ S3_PUBLIC_URL_BASE=https://pub-xxxx.r2.dev
 ## Deployment (Vercel)
 
 1. Set `DATABASE_URL` (Neon **Pooled** connection string), `AUTH_SECRET`, and storage env vars for Production.
-2. Run migrations in CI or manually: `bun run db:migrate:deploy`
+2. Run migrations in CI or manually: `npm run db:migrate:deploy`
 3. Check Vercel function logs if you see a digest error on deploy.
 
 ---
@@ -99,14 +99,14 @@ S3_PUBLIC_URL_BASE=https://pub-xxxx.r2.dev
 
 | Script | Purpose |
 |--------|---------|
-| `bun run dev` | Generate Prisma client + start dev server |
-| `bun run build` | Production build |
-| `bun test tests/unit` | Unit tests |
-| `bun run db:migrate:deploy` | Apply migrations |
-| `bun run seed:admin` | Create admin user |
-| `bun run migrate:content` | One-time legacy import |
-| `bun run backfill:portfolio-slugs` | Slug + heroMediaId backfill |
-| `bun run ci` | Lint, migrate, validate, build |
+| `npm run dev` | Generate Prisma client + start dev server |
+| `npm run build` | Production build |
+| `npm test` | Unit tests (Vitest) |
+| `npm run db:migrate:deploy` | Apply migrations |
+| `npm run seed:admin` | Create admin user |
+| `npm run migrate:content` | One-time legacy import |
+| `npm run backfill:portfolio-slugs` | Slug + heroMediaId backfill |
+| `npm run ci` | Audit, lint, migrate, validate, build |
 
 ---
 
@@ -133,7 +133,7 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the full V2 system map.
 ## Quality
 
 ```bash
-bun test tests/unit
-npx tsc --noEmit
+npm test
+npm run typecheck
 npm run lint
 ```
